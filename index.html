@@ -1,2147 +1,569 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Riya Gupta — Business Analyst & Data Professional</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-
+<title>Riya Gupta | Business Analyst, MBA</title>
+<meta name="description" content="Riya Gupta: MBA candidate in Information Systems at San Diego State University. Business analysis, FP&A, analytics, and AI-enabled operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#FAF8F4;
+  --paper-2:#F2EEE6;
+  --card:#FFFFFF;
+  --ink:#1B2333;
+  --navy:#14213D;
+  --muted:#5B6473;
+  --faint:#8A919C;
+  --line:#E4DFD6;
+  --accent:#8A6D3B;
+  --accent-soft:#F1E9DA;
+  --serif:'Source Serif 4',Georgia,'Times New Roman',serif;
+  --sans:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  --max:1120px;
 }
-
-:root {
-  --bg: #080C10;
-  --bg2: #0D1117;
-  --bg3: #161B22;
-  --border: #21262D;
-  --border-bright: #30363D;
-  --green: #00FF88;
-  --green-dim: #00C968;
-  --green-glow: rgba(0, 255, 136, 0.15);
-  --blue: #58A6FF;
-  --purple: #BC8CFF;
-  --white: #E6EDF3;
-  --mid: #8B949E;
-  --dim: #484F58;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  background: var(--bg);
-  color: var(--white);
-  font-family: 'Space Grotesk', sans-serif;
-  font-size: 16px;
-  line-height: 1.6;
-  -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
-}
-
-/* GRID BACKGROUND */
-
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(0,255,136,0.03) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(0,255,136,0.03) 1px, transparent 1px);
-  background-size: 40px 40px;
-  pointer-events: none;
-  z-index: 0;
-}
-
-* {
-  position: relative;
-  z-index: 1;
-}
-
-/* SCROLLBAR */
-
-::-webkit-scrollbar {
-  width: 4px;
-}
-
-::-webkit-scrollbar-track {
-  background: var(--bg);
-}
-
-::-webkit-scrollbar-thumb {
-  background: var(--green-dim);
-}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 2rem}
 
 /* NAV */
-
-nav {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 100;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 1rem 4rem;
-  background: rgba(8, 12, 16, 0.88);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-}
-
-.nav-logo {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.9rem;
-  color: var(--green);
-  text-decoration: none;
-  letter-spacing: 0.05em;
-}
-
-.nav-logo span {
-  color: var(--mid);
-}
-
-.nav-links {
-  display: flex;
-  gap: 1.45rem;
-  list-style: none;
-}
-
-.nav-links a {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  color: var(--mid);
-  text-decoration: none;
-  letter-spacing: 0.07em;
-  transition: color 0.2s;
-}
-
-.nav-links a::before {
-  content: './';
-  color: var(--dim);
-}
-
-.nav-links a:hover {
-  color: var(--green);
-}
+nav{position:sticky;top:0;z-index:50;background:rgba(250,248,244,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-family:var(--serif);font-weight:700;font-size:1.15rem;text-decoration:none;letter-spacing:.01em}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:1.75rem;list-style:none}
+.nav-links a{font-size:.85rem;color:var(--muted);text-decoration:none;font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{font-size:.82rem;font-weight:600;text-decoration:none;padding:.5rem 1rem;border:1px solid var(--ink);border-radius:2px;transition:all .2s}
+.nav-cta:hover{background:var(--ink);color:var(--paper)}
 
 /* HERO */
+.hero{padding:6rem 0 5rem;border-bottom:1px solid var(--line)}
+.hero .wrap{display:grid;grid-template-columns:1.25fr 1fr;gap:4rem;align-items:center}
+.eyebrow{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:1.25rem}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(2.8rem,5.5vw,4.4rem);line-height:1.05;letter-spacing:-.015em;margin-bottom:1.25rem}
+.hero-role{font-family:var(--serif);font-size:1.3rem;color:var(--muted);margin-bottom:1.5rem;font-style:italic}
+.hero-text{font-size:1.05rem;color:var(--muted);max-width:540px;margin-bottom:2.25rem}
+.btns{display:flex;gap:.85rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.5rem;font-size:.88rem;font-weight:600;text-decoration:none;border-radius:2px;transition:all .2s;border:1px solid var(--navy)}
+.btn-solid{background:var(--navy);color:#fff}
+.btn-solid:hover{background:var(--accent);border-color:var(--accent)}
+.btn-ghost{color:var(--navy)}
+.btn-ghost:hover{background:var(--accent-soft)}
 
-.hero {
-  min-height: 100vh;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: center;
-  padding: 8rem 4rem 4rem;
-  gap: 4rem;
-  border-bottom: 1px solid var(--border);
-}
+.stats{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:var(--card)}
+.stat{padding:1.75rem 1.5rem;border-bottom:1px solid var(--line)}
+.stat:nth-child(odd){border-right:1px solid var(--line)}
+.stat:nth-last-child(-n+2){border-bottom:none}
+.stat-num{font-family:var(--serif);font-size:2.2rem;font-weight:700;color:var(--navy);line-height:1.1;margin-bottom:.35rem}
+.stat-label{font-size:.82rem;color:var(--muted);line-height:1.45}
 
-.terminal-prompt {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.8rem;
-  color: var(--green);
-  margin-bottom: 1.5rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
+/* SECTIONS */
+section{padding:5.5rem 0;border-bottom:1px solid var(--line)}
+.alt{background:var(--paper-2)}
+.sec-head{margin-bottom:3rem;max-width:720px}
+.sec-label{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem}
+h2{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.sec-intro{color:var(--muted);margin-top:1rem;font-size:1rem}
 
-.terminal-prompt::before {
-  content: '▶';
-  font-size: 0.6rem;
-  animation: blink 1.2s infinite;
-}
-
-@keyframes blink {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0; }
-}
-
-.hero-name {
-  font-size: clamp(3rem, 6vw, 5.5rem);
-  font-weight: 700;
-  line-height: 1;
-  color: var(--white);
-  margin-bottom: 0.5rem;
-  letter-spacing: -0.02em;
-}
-
-.hero-name .highlight {
-  color: transparent;
-  -webkit-text-stroke: 1px var(--green);
-}
-
-.hero-role {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.9rem;
-  color: var(--green);
-  margin-bottom: 1.5rem;
-  letter-spacing: 0.05em;
-}
-
-.hero-tagline {
-  font-size: 1rem;
-  color: var(--mid);
-  max-width: 470px;
-  line-height: 1.75;
-  margin-bottom: 2.5rem;
-}
-
-.hero-ctas {
-  display: flex;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
-
-.btn-primary,
-.btn-outline {
-  padding: 0.75rem 1.75rem;
-  font-family: 'Space Mono', monospace;
-  font-size: 0.8rem;
-  font-weight: 700;
-  cursor: pointer;
-  text-decoration: none;
-  display: inline-block;
-  letter-spacing: 0.05em;
-  transition: all 0.2s;
-}
-
-.btn-primary {
-  background: var(--green);
-  color: var(--bg);
-  border: 1px solid var(--green);
-}
-
-.btn-primary:hover {
-  background: var(--white);
-  border-color: var(--white);
-  box-shadow: 0 0 20px var(--green-glow);
-}
-
-.btn-outline {
-  background: transparent;
-  color: var(--green);
-  border: 1px solid var(--green);
-}
-
-.btn-outline:hover {
-  background: var(--green-glow);
-  box-shadow: 0 0 20px var(--green-glow);
-}
-
-/* STAT CARDS */
-
-.hero-right {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-}
-
-.stat-card {
-  background: var(--bg2);
-  padding: 2rem 1.5rem;
-  overflow: hidden;
-  transition: background 0.2s;
-}
-
-.stat-card::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 2px;
-  height: 100%;
-  background: var(--green);
-  opacity: 0;
-  transition: opacity 0.2s;
-}
-
-.stat-card:hover {
-  background: var(--bg3);
-}
-
-.stat-card:hover::after,
-.stat-card.featured::after {
-  opacity: 1;
-}
-
-.stat-card.featured {
-  background: var(--bg3);
-}
-
-.stat-number {
-  font-family: 'Space Mono', monospace;
-  font-size: 2.4rem;
-  font-weight: 700;
-  color: var(--green);
-  line-height: 1;
-  margin-bottom: 0.5rem;
-  text-shadow: 0 0 20px var(--green-glow);
-}
-
-.stat-label {
-  font-size: 0.78rem;
-  color: var(--mid);
-  line-height: 1.4;
-}
-
-.stat-card.wide {
-  grid-column: span 2;
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-  padding: 1.5rem 2rem;
-}
-
-.stat-card.wide .stat-number {
-  font-size: 1.7rem;
-}
-
-.stack-pills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-}
-
-.stack-pill {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
-  padding: 0.2rem 0.5rem;
-  border: 1px solid var(--border-bright);
-  color: var(--mid);
-  letter-spacing: 0.05em;
-}
-
-/* GENERAL SECTIONS */
-
-section {
-  padding: 6rem 4rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.section-label {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  color: var(--green);
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  margin-bottom: 0.8rem;
-  display: flex;
-  align-items: center;
-  gap: 0.8rem;
-}
-
-.section-label::after {
-  content: '';
-  flex: 1;
-  max-width: 60px;
-  height: 1px;
-  background: var(--green);
-  opacity: 0.4;
-}
-
-.section-title {
-  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-  font-weight: 700;
-  line-height: 1.1;
-  margin-bottom: 3rem;
-  letter-spacing: -0.02em;
-}
-
-.section-intro {
-  color: var(--mid);
-  max-width: 720px;
-  font-size: 0.95rem;
-  margin-top: -1.8rem;
-  margin-bottom: 3rem;
-  line-height: 1.75;
-}
-
-/* IMPACT */
-
-.impact-section {
-  background: var(--bg2);
-}
-
-.impact-terminal {
-  background: var(--bg);
-  border: 1px solid var(--border-bright);
-  margin-top: 3rem;
-  overflow: hidden;
-}
-
-.terminal-bar {
-  background: var(--bg3);
-  padding: 0.6rem 1rem;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  border-bottom: 1px solid var(--border);
-}
-
-.terminal-dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-}
-
-.terminal-dot.red { background: #FF5F57; }
-.terminal-dot.yellow { background: #FEBC2E; }
-.terminal-dot.green { background: #28C840; }
-
-.terminal-title {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  color: var(--mid);
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.terminal-body {
-  padding: 2rem;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 3rem;
-}
-
-.terminal-line {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.82rem;
-  line-height: 1.8;
-  color: var(--mid);
-  margin-bottom: 0.5rem;
-}
-
-.terminal-line .cmd { color: var(--green); }
-.terminal-line .str { color: var(--purple); }
-.terminal-line .num { color: #FF9500; }
-.terminal-line .comment { color: var(--dim); }
-
-.impact-metrics {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 1.5rem;
-  border-left: 1px solid var(--border);
-  padding-left: 3rem;
-}
-
-.metric-row {
-  display: flex;
-  align-items: baseline;
-  gap: 1rem;
-}
-
-.metric-val {
-  font-family: 'Space Mono', monospace;
-  font-size: 2rem;
-  font-weight: 700;
-  color: var(--green);
-  text-shadow: 0 0 20px var(--green-glow);
-  white-space: nowrap;
-}
-
-.metric-desc {
-  font-size: 0.85rem;
-  color: var(--mid);
-  line-height: 1.4;
-}
+/* CASE STUDY */
+.case{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--card)}
+.case-step{padding:2rem 1.6rem;border-right:1px solid var(--line)}
+.case-step:last-child{border-right:none}
+.case-num{font-family:var(--serif);font-size:.95rem;color:var(--accent);font-weight:600;margin-bottom:.6rem}
+.case-step h3{font-family:var(--serif);font-size:1.25rem;margin-bottom:.6rem}
+.case-step p{font-size:.9rem;color:var(--muted)}
+.case-result{display:flex;gap:3rem;flex-wrap:wrap;margin-top:2rem;padding:1.75rem 2rem;background:var(--navy);color:#fff}
+.case-result div{display:flex;flex-direction:column}
+.case-result strong{font-family:var(--serif);font-size:1.9rem;line-height:1.1}
+.case-result span{font-size:.82rem;color:#C9CED8}
 
 /* EXPERIENCE */
+.role{display:grid;grid-template-columns:220px 1fr;gap:2.5rem;padding:2.25rem 0;border-top:1px solid var(--line)}
+.role:first-of-type{border-top:none;padding-top:0}
+.role-meta .dates{font-size:.85rem;font-weight:600;color:var(--ink)}
+.role-meta .place{font-size:.82rem;color:var(--faint);margin-top:.2rem}
+.role h3{font-family:var(--serif);font-size:1.4rem;line-height:1.25}
+.role .org{font-size:.92rem;color:var(--accent);font-weight:600;margin:.2rem 0 .9rem}
+.role ul{list-style:none;display:flex;flex-direction:column;gap:.55rem}
+.role li{font-size:.93rem;color:var(--muted);padding-left:1.1rem;position:relative}
+.role li::before{content:'';position:absolute;left:0;top:.7em;width:5px;height:5px;background:var(--accent);border-radius:50%}
+.role li b{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.1rem}
+.tag{font-size:.72rem;font-weight:500;padding:.25rem .6rem;border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:2px}
 
-.exp-card {
-  border: 1px solid var(--border);
-  background: var(--bg2);
-  padding: 2.5rem;
-  margin-bottom: 1.5rem;
-  transition: border-color 0.2s, background 0.2s;
-}
-
-.exp-card:hover {
-  border-color: var(--green);
-  background: var(--bg3);
-}
-
-.exp-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  margin-bottom: 1rem;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.exp-company {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
-  color: var(--green);
-  letter-spacing: 0.1em;
-  margin-bottom: 0.3rem;
-}
-
-.exp-title {
-  font-size: 1.3rem;
-  font-weight: 600;
-  color: var(--white);
-}
-
-.exp-date {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
-  color: var(--dim);
-  border: 1px solid var(--border);
-  padding: 0.3rem 0.7rem;
-  white-space: nowrap;
-}
-
-.exp-desc {
-  color: var(--mid);
-  font-size: 0.92rem;
-  line-height: 1.75;
-  margin-bottom: 1.2rem;
-}
-
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.tag {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
-  padding: 0.25rem 0.6rem;
-  border: 1px solid var(--border-bright);
-  color: var(--mid);
-  letter-spacing: 0.05em;
-  transition: all 0.2s;
-}
-
-.tag:hover {
-  border-color: var(--green);
-  color: var(--green);
-}
+/* CARDS GRID */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.25rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.card{background:var(--card);border:1px solid var(--line);padding:2rem;display:flex;flex-direction:column;transition:border-color .2s,box-shadow .2s}
+.card:hover{border-color:#CFC6B6;box-shadow:0 6px 24px rgba(20,33,61,.06)}
+.card .meta{font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-bottom:.7rem}
+.card h3{font-family:var(--serif);font-size:1.22rem;line-height:1.3;margin-bottom:.7rem}
+.card p{font-size:.9rem;color:var(--muted);flex:1}
+.card .big{font-family:var(--serif);font-size:1.6rem;font-weight:700;color:var(--navy);margin-bottom:.4rem}
+.link{display:inline-block;margin-top:1.25rem;font-size:.84rem;font-weight:600;color:var(--navy);text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px;align-self:flex-start}
+.link:hover{color:var(--accent)}
+.sub-head{font-family:var(--serif);font-size:1.35rem;margin:3.5rem 0 1.25rem}
 
 /* EDUCATION */
+.edu h3{font-family:var(--serif);font-size:1.3rem;line-height:1.3;margin-bottom:.3rem}
+.edu .school{color:var(--accent);font-weight:600;font-size:.92rem;margin-bottom:.2rem}
+.edu .loc{color:var(--faint);font-size:.82rem;margin-bottom:1rem}
+.edu .courses{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding-top:1rem}
 
-.education-section {
-  background: var(--bg);
-}
-
-.education-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-}
-
-.education-card {
-  background: var(--bg2);
-  padding: 2.5rem;
-  transition: background 0.2s;
-}
-
-.education-card:hover {
-  background: var(--bg3);
-}
-
-.education-status {
-  font-family: 'Space Mono', monospace;
-  color: var(--green);
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 1rem;
-}
-
-.education-degree {
-  font-size: 1.25rem;
-  font-weight: 600;
-  color: var(--white);
-  line-height: 1.35;
-  margin-bottom: 0.7rem;
-}
-
-.education-school {
-  color: var(--mid);
-  font-size: 0.92rem;
-  margin-bottom: 1.2rem;
-}
-
-.education-meta {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.7rem;
-  color: var(--dim);
-  line-height: 1.9;
-}
-
-.education-courses {
-  margin-top: 1.3rem;
-  padding-top: 1.3rem;
-  border-top: 1px solid var(--border);
-  color: var(--mid);
-  font-size: 0.82rem;
-  line-height: 1.7;
-}
-
-/* FEATURED PROJECTS */
-
-.projects-section {
-  background: var(--bg2);
-}
-
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-}
-
-.project-card {
-  background: var(--bg2);
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.85rem;
-  transition: background 0.2s;
-  overflow: hidden;
-}
-
-.project-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background: linear-gradient(90deg, var(--green), transparent);
-  opacity: 0;
-  transition: opacity 0.2s;
-}
-
-.project-card:hover {
-  background: var(--bg3);
-}
-
-.project-card:hover::before {
-  opacity: 1;
-}
-
-.project-index {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
-  color: var(--dim);
-  letter-spacing: 0.1em;
-}
-
-.project-title {
-  font-size: 1.05rem;
-  font-weight: 600;
-  color: var(--white);
-  line-height: 1.35;
-}
-
-.project-desc {
-  font-size: 0.85rem;
-  color: var(--mid);
-  line-height: 1.7;
-  flex: 1;
-}
-
-.project-tools {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.5rem;
-}
-
-.tool-tag {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.61rem;
-  padding: 0.16rem 0.45rem;
-  background: var(--bg3);
-  border: 1px solid var(--border-bright);
-  color: var(--dim);
-  letter-spacing: 0.03em;
-}
-
-.project-links {
-  display: flex;
-  gap: 0.6rem;
-  flex-wrap: wrap;
-  margin-top: 1rem;
-  padding-top: 1rem;
-  border-top: 1px solid var(--border);
-}
-
-.project-link {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.67rem;
-  color: var(--green);
-  text-decoration: none;
-  border: 1px solid var(--border-bright);
-  padding: 0.48rem 0.75rem;
-  transition: all 0.2s;
-  letter-spacing: 0.04em;
-}
-
-.project-link::before {
-  content: '↗ ';
-}
-
-.project-link:hover {
-  border-color: var(--green);
-  background: var(--green-glow);
-  box-shadow: 0 0 16px var(--green-glow);
-}
-
-/* ADDITIONAL PROJECTS */
-
-.additional-heading {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.72rem;
-  color: var(--green);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-top: 4rem;
-  margin-bottom: 1.2rem;
-}
-
-.additional-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-}
-
-.additional-card {
-  background: var(--bg);
-  padding: 1.6rem;
-  transition: background 0.2s;
-}
-
-.additional-card:hover {
-  background: var(--bg3);
-}
-
-.additional-meta {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.61rem;
-  color: var(--dim);
-  letter-spacing: 0.08em;
-  margin-bottom: 0.55rem;
-}
-
-.additional-title {
-  font-size: 0.98rem;
-  font-weight: 600;
-  margin-bottom: 0.65rem;
-  color: var(--white);
-}
-
-.additional-desc {
-  font-size: 0.8rem;
-  color: var(--mid);
-  line-height: 1.65;
-  margin-bottom: 1rem;
-}
-
-/* CERTIFICATIONS */
-
-.cert-strip {
-  background: var(--bg3);
-  padding: 2rem 4rem;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-
-.cert-inner {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem;
-  align-items: center;
-}
-
-.cert-label {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.68rem;
-  color: var(--green);
-  letter-spacing: 0.1em;
-  margin-right: 0.5rem;
-}
-
-.cert-badge {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.68rem;
-  padding: 0.3rem 0.75rem;
-  border: 1px solid var(--border-bright);
-  color: var(--mid);
-  background: var(--bg2);
-  letter-spacing: 0.03em;
-}
+/* CERTS */
+.certs{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.5rem;align-items:center}
+.certs .lbl{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:.5rem}
+.cert{font-size:.82rem;padding:.45rem .9rem;border:1px solid var(--line);background:var(--card);border-radius:2px}
 
 /* SKILLS */
-
-.skills-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
-}
-
-.skill-group {
-  background: var(--bg2);
-  padding: 1.75rem;
-  transition: background 0.2s;
-}
-
-.skill-group:hover {
-  background: var(--bg3);
-}
-
-.skill-group-title {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.68rem;
-  color: var(--green);
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 1.2rem;
-  padding-bottom: 0.8rem;
-  border-bottom: 1px solid var(--border-bright);
-}
-
-.skill-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-
-.skill-list li {
-  font-size: 0.85rem;
-  color: var(--mid);
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  transition: color 0.15s;
-}
-
-.skill-list li:hover {
-  color: var(--white);
-}
-
-.skill-list li::before {
-  content: '›';
-  color: var(--green);
-  font-size: 1rem;
-}
+.skill-group h3{font-family:var(--serif);font-size:1.1rem;margin-bottom:.9rem;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
+.skill-group ul{list-style:none;display:flex;flex-direction:column;gap:.4rem}
+.skill-group li{font-size:.88rem;color:var(--muted)}
 
 /* CONTACT */
+.contact{text-align:center;background:var(--navy);color:#fff;border-bottom:none}
+.contact .sec-label{color:#D9C49E}
+.contact h2{color:#fff;margin-bottom:1rem}
+.contact p{color:#C9CED8;max-width:600px;margin:0 auto .4rem}
+.contact .small{font-size:.85rem;color:#9EA6B4}
+.contact-links{display:flex;justify-content:center;gap:1rem;flex-wrap:wrap;margin-top:2.25rem}
+.contact-links a{font-size:.88rem;font-weight:500;text-decoration:none;padding:.75rem 1.3rem;border:1px solid rgba(255,255,255,.35);border-radius:2px;transition:all .2s;color:#fff}
+.contact-links a:hover{background:#fff;color:var(--navy)}
+footer{background:var(--navy);color:#9EA6B4;font-size:.78rem;border-top:1px solid rgba(255,255,255,.12)}
+footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;flex-wrap:wrap;gap:.5rem}
 
-.contact-section {
-  text-align: center;
-  padding: 6rem 4rem;
-}
-
-.contact-title {
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 700;
-  margin-bottom: 1rem;
-  letter-spacing: -0.02em;
-  line-height: 1.25;
-}
-
-.contact-title span {
-  color: var(--green);
-}
-
-.contact-sub {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.82rem;
-  color: var(--white);
-  margin-bottom: 3rem;
-  line-height: 1.9;
-}
-
-.contact-sub-secondary {
-  color: var(--mid);
-  font-size: 0.78rem;
-}
-
-.contact-sub-tertiary {
-  color: var(--dim);
-  font-size: 0.72rem;
-}
-
-.contact-links {
-  display: flex;
-  justify-content: center;
-  gap: 1.5rem;
-  flex-wrap: wrap;
-}
-
-.contact-link {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.78rem;
-  color: var(--white);
-  text-decoration: none;
-  padding: 0.75rem 1.5rem;
-  border: 1px solid var(--border-bright);
-  letter-spacing: 0.05em;
-  transition: all 0.2s;
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.contact-link::before {
-  content: '↗';
-  color: var(--green);
-}
-
-.contact-link:hover {
-  border-color: var(--green);
-  color: var(--green);
-  background: var(--green-glow);
-}
-
-/* FOOTER */
-
-footer {
-  padding: 1.5rem 4rem;
-  border-top: 1px solid var(--border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-footer p {
-  font-family: 'Space Mono', monospace;
-  font-size: 0.65rem;
-  color: var(--dim);
-  letter-spacing: 0.05em;
-}
-
-footer .status {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  color: var(--green);
-}
-
-footer .status::before {
-  content: '';
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--green);
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.3; }
-}
-
-/* ANIMATIONS */
-
-.fade-in {
-  opacity: 0;
-  transform: translateY(16px);
-  transition: opacity 0.5s ease, transform 0.5s ease;
-}
-
-.fade-in.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
+/* REVEAL (only when JS runs) */
+.js .reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.visible{opacity:1;transform:none}
 
 /* RESPONSIVE */
-
-@media (max-width: 1000px) {
-
-  nav {
-    padding: 1rem 1.5rem;
-  }
-
-  .nav-links {
-    gap: 0.9rem;
-  }
-
-  .hero {
-    grid-template-columns: 1fr;
-    padding: 7rem 1.5rem 4rem;
-  }
-
-  section {
-    padding: 4rem 1.5rem;
-  }
-
-  .terminal-body {
-    grid-template-columns: 1fr;
-  }
-
-  .impact-metrics {
-    border-left: none;
-    border-top: 1px solid var(--border);
-    padding-left: 0;
-    padding-top: 2rem;
-  }
-
-  .education-grid,
-  .projects-grid,
-  .additional-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .cert-strip {
-    padding: 2rem 1.5rem;
-  }
-
-  footer {
-    padding: 1.5rem;
-    flex-direction: column;
-    gap: 0.5rem;
-    text-align: center;
-  }
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr;gap:3rem}
+  .case{grid-template-columns:1fr 1fr}
+  .case-step:nth-child(2){border-right:none}
+  .case-step:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .grid-3{grid-template-columns:1fr 1fr}
+  .role{grid-template-columns:1fr;gap:.75rem}
+  .nav-links{display:none}
 }
-
-@media (max-width: 720px) {
-
-  .nav-links {
-    display: none;
-  }
-
-  .hero-right {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .stat-card.wide {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+@media (max-width:640px){
+  .wrap{padding:0 1rem}
+  .hero{padding:4rem 0 3.5rem}
+  section{padding:4rem 0}
+  .case,.grid-2,.grid-3{grid-template-columns:1fr}
+  .case-step{border-right:none;border-bottom:1px solid var(--line)}
+  .case-step:last-child{border-bottom:none}
+  .stat-num{font-size:1.8rem}
+  .stat{padding:1.3rem 1.1rem}
+  .case-result{gap:1.5rem;padding:1.5rem}
+  footer .wrap{padding:1.25rem 1rem;justify-content:center;text-align:center}
 }
-
 </style>
-
 </head>
-
 <body>
 
-<!-- NAV -->
-
 <nav>
-
-  <a href="#" class="nav-logo">
-    riya<span>@portfolio</span>:~$
-  </a>
-
-  <ul class="nav-links">
-    <li><a href="#impact">impact</a></li>
-    <li><a href="#experience">experience</a></li>
-    <li><a href="#education">education</a></li>
-    <li><a href="#projects">projects</a></li>
-    <li><a href="#skills">skills</a></li>
-    <li><a href="#contact">contact</a></li>
-  </ul>
-
+  <div class="wrap">
+    <a href="#" class="logo">Riya Gupta<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#case">Case Study</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Contact</a>
+  </div>
 </nav>
 
 <!-- HERO -->
-
-<section class="hero">
-
-  <div class="hero-left">
-
-    <p class="terminal-prompt">
-      MBA Candidate · SDSU Information Systems · Dec 2026
-    </p>
-
-    <h1 class="hero-name">
-      Riya<br>
-      <span class="highlight">Gupta</span>
-    </h1>
-
-    <p class="hero-role">
-      Business Analyst & Data Professional
-    </p>
-
-    <p class="hero-tagline">
-      I build systems that fix real problems — not just reports that describe them.
-      2+ years turning messy data, broken processes, and complex business needs into
-      solutions across analytics, enterprise systems, and operations.
-    </p>
-
-    <div class="hero-ctas">
-      <a href="#contact" class="btn-primary">Get in Touch</a>
-      <a href="#projects" class="btn-outline">View Projects</a>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">MBA Candidate &middot; Information Systems &middot; San Diego State University</p>
+      <h1>Riya Gupta</h1>
+      <p class="hero-role">Business Analyst &amp; Finance-minded Problem Solver</p>
+      <p class="hero-text">
+        I turn messy data and broken processes into fixes people actually use. Over two years as a
+        Business Analyst in manufacturing, I ran monthly financial reporting, variance analysis, and
+        forecasting, gathered requirements and tested system changes, and traced a $30,000 annual loss
+        to its root cause. Today I lead the business model and strategy workstream on an MBA consulting
+        engagement with HP and build AI agents that speed up the team's research.
+      </p>
+      <div class="btns">
+        <a href="#case" class="btn btn-solid">Read the Case Study</a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
     </div>
 
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num">$24K</div>
+        <div class="stat-label">Saved a year within four months by fixing a data-entry problem</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" style="white-space:nowrap;font-size:clamp(1.5rem,2.6vw,2.2rem)">12% &rarr; &lt;4%</div>
+        <div class="stat-label">Data-entry error rate after the automated fix</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">15</div>
+        <div class="stat-label">Financial and operational dashboards built in Power BI and Tableau</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2+ yrs</div>
+        <div class="stat-label">Business analysis, FP&amp;A, and reporting experience</div>
+      </div>
+    </div>
   </div>
+</header>
 
-  <div class="hero-right">
+<!-- CASE STUDY -->
+<section id="case" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Signature Case Study</p>
+      <h2>The $30,000 problem nobody had traced.</h2>
+      <p class="sec-intro">ARS Industries, an ISO 9001 manufacturer. The numbers kept failing to match, and the losses were real.</p>
+    </div>
 
-    <div class="stat-card featured">
-      <div class="stat-number">$24K</div>
-      <div class="stat-label">
-        Recovered at ARS Industries in 4 months
+    <div class="case reveal">
+      <div class="case-step">
+        <p class="case-num">01</p>
+        <h3>Problem</h3>
+        <p>The business was losing about $30,000 a year, and reports built on the same data kept disagreeing with each other.</p>
+      </div>
+      <div class="case-step">
+        <p class="case-num">02</p>
+        <h3>Diagnosis</h3>
+        <p>I traced the loss to a 12% data-entry error rate, driven by dimensions typed in by hand.</p>
+      </div>
+      <div class="case-step">
+        <p class="case-num">03</p>
+        <h3>Fix</h3>
+        <p>I wrote data-entry and validation rules (allowed value ranges, no blank fields, flagged exceptions) and built an automated fix in Excel VBA.</p>
+      </div>
+      <div class="case-step">
+        <p class="case-num">04</p>
+        <h3>Result</h3>
+        <p>Errors fell below 4%, saving $24,000 a year within four months, and I documented the new rules in SOPs for the team.</p>
       </div>
     </div>
 
-    <div class="stat-card">
-      <div class="stat-number">80%</div>
-      <div class="stat-label">
-        Material waste reduction via automation
-      </div>
+    <div class="case-result reveal">
+      <div><strong>$30,000</strong><span>annual loss traced</span></div>
+      <div><strong>12% &rarr; &lt;4%</strong><span>error rate</span></div>
+      <div><strong>$24,000</strong><span>saved a year, within four months</span></div>
     </div>
-
-    <div class="stat-card">
-      <div class="stat-number">88%+</div>
-      <div class="stat-label">
-        Predictive model accuracy on healthcare data
-      </div>
-    </div>
-
-    <div class="stat-card">
-      <div class="stat-number">40%</div>
-      <div class="stat-label">
-        Campaign engagement lift via A/B testing
-      </div>
-    </div>
-
-    <div class="stat-card wide">
-
-      <div>
-        <div class="stat-number">2+ years</div>
-        <div class="stat-label">
-          Operational business analysis experience
-        </div>
-      </div>
-
-      <div class="stack-pills">
-        <span class="stack-pill">SQL</span>
-        <span class="stack-pill">Python</span>
-        <span class="stack-pill">Power BI</span>
-        <span class="stack-pill">Tableau</span>
-        <span class="stack-pill">R</span>
-        <span class="stack-pill">AWS RDS</span>
-        <span class="stack-pill">ERP</span>
-        <span class="stack-pill">Jira</span>
-      </div>
-
-    </div>
-
   </div>
-
-</section>
-
-<!-- IMPACT -->
-
-<section class="impact-section" id="impact">
-
-  <p class="section-label">Signature Work</p>
-
-  <h2 class="section-title">
-    The problem nobody had mapped.
-  </h2>
-
-  <div class="impact-terminal fade-in">
-
-    <div class="terminal-bar">
-
-      <div class="terminal-dot red"></div>
-      <div class="terminal-dot yellow"></div>
-      <div class="terminal-dot green"></div>
-
-      <span class="terminal-title">
-        ars_industries_case_study.py
-      </span>
-
-    </div>
-
-    <div class="terminal-body">
-
-      <div>
-
-        <div class="terminal-line">
-          <span class="comment">
-            # Operational problem identified at ARS Industries
-          </span>
-        </div>
-
-        <div class="terminal-line">
-          <span class="comment">
-            # ISO 9001:2015 precision manufacturing environment
-          </span>
-        </div>
-
-        <br>
-
-        <div class="terminal-line">
-          <span class="cmd">annual_loss</span> =
-          <span class="num">30000</span>
-          <span class="comment"># USD</span>
-        </div>
-
-        <div class="terminal-line">
-          <span class="cmd">error_rate</span> =
-          <span class="num">0.12</span>
-          <span class="comment"># operational data-entry error</span>
-        </div>
-
-        <div class="terminal-line">
-          <span class="cmd">root_cause</span> =
-          <span class="str">"manual data re-entry"</span>
-        </div>
-
-        <br>
-
-        <div class="terminal-line">
-          <span class="comment">
-            # Solution
-          </span>
-        </div>
-
-        <div class="terminal-line">
-          <span class="cmd">automation</span> =
-          <span class="str">"Excel validation + workflow automation"</span>
-        </div>
-
-        <div class="terminal-line">
-          <span class="cmd">reporting</span> =
-          <span class="str">"Power BI operational visibility"</span>
-        </div>
-
-        <br>
-
-        <div class="terminal-line">
-          <span class="cmd">waste_reduction</span> =
-          <span class="num">0.80</span>
-        </div>
-
-        <div class="terminal-line">
-          <span class="cmd">recovered</span> =
-          <span class="num">24000</span>
-          <span class="comment"># USD</span>
-        </div>
-
-      </div>
-
-      <div class="impact-metrics">
-
-        <div class="metric-row">
-          <div class="metric-val">80%</div>
-          <div class="metric-desc">
-            reduction in<br>identified waste
-          </div>
-        </div>
-
-        <div class="metric-row">
-          <div class="metric-val">$24K</div>
-          <div class="metric-desc">
-            value recovered<br>within four months
-          </div>
-        </div>
-
-        <div class="metric-row">
-          <div class="metric-val">12%</div>
-          <div class="metric-desc">
-            operational error<br>rate identified
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
 </section>
 
 <!-- EXPERIENCE -->
-
 <section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Experience</p>
+      <h2>Where I've done the work.</h2>
+    </div>
 
-  <p class="section-label">Experience</p>
-
-  <h2 class="section-title">
-    Where I've made an impact.
-  </h2>
-
-  <!-- HP BARCELONA -->
-
-  <div class="exp-card fade-in">
-
-    <div class="exp-header">
-
-      <div>
-        <p class="exp-company">
-          HP Barcelona · San Diego, CA
-        </p>
-
-        <h3 class="exp-title">
-          MBA Consultant
-        </h3>
+    <div class="role reveal">
+      <div class="role-meta">
+        <p class="dates">Aug 2026 &ndash; Present</p>
+        <p class="place">San Diego, California</p>
       </div>
-
-      <span class="exp-date">
-        Aug 2026 – Dec 2026
-      </span>
-
-    </div>
-
-    </p>
-
-    <div class="tag-row">
-      <span class="tag">Market Research</span>
-      <span class="tag">Stakeholder Interviews</span>
-      <span class="tag">Reverse Logistics</span>
-      <span class="tag">Regulatory Analysis</span>
-      <span class="tag">Business Model Analysis</span>
-      <span class="tag">Circular Economy</span>
-      <span class="tag">Consulting</span>
-    </div>
-
-  </div>
-
-  <!-- ARS -->
-
-  <div class="exp-card fade-in">
-
-    <div class="exp-header">
-
       <div>
-        <p class="exp-company">
-          ARS Industries · Vadodara, India
-        </p>
-
-        <h3 class="exp-title">
-          Business Analyst
-        </h3>
+        <h3>MBA Consultant</h3>
+        <p class="org">HP Inc. &middot; SDSU MBA Consulting Program</p>
+        <ul>
+          <li><b>Lead the business model and strategy workstream</b> on an international consulting engagement, presenting to client stakeholders in weekly meetings across time zones (details under NDA).</li>
+          <li><b>Own the competitive landscape research</b> and benchmarking that feeds the team's recommendations.</li>
+          <li><b>Built Claude AI agents</b> that automate research summaries and survey data cleaning, and maintain a reusable prompt library, checking every output for accuracy.</li>
+          <li><b>Lead AI knowledge-sharing sessions</b> for the team, with live demos and slides on building AI tools into daily work.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Business Model Strategy</span><span class="tag">Competitive Analysis</span><span class="tag">Customer Research</span><span class="tag">Stakeholder Management</span><span class="tag">AI Agents</span>
+        </div>
       </div>
-
-      <span class="exp-date">
-        Sep 2021 – Oct 2023
-      </span>
-
     </div>
 
-    <p class="exp-desc">
-      Business Analyst in an ISO 9001:2015-certified precision manufacturing
-      environment, supporting business and technical processes across production,
-      supply chain, finance, and IT. Worked across ERP, MRP, and MES systems,
-      requirements analysis, process mapping, reporting, data validation, root
-      cause analysis, UAT, and continuous improvement. Delivered an automated
-      solution that reduced identified waste by 80% and recovered $24,000.
-    </p>
-
-    <div class="tag-row">
-      <span class="tag">ISO 9001:2015</span>
-      <span class="tag">ERP · MRP · MES</span>
-      <span class="tag">Power BI</span>
-      <span class="tag">Tableau</span>
-      <span class="tag">Excel</span>
-      <span class="tag">SQL</span>
-      <span class="tag">Process Mapping</span>
-      <span class="tag">UAT</span>
-      <span class="tag">Root Cause Analysis</span>
-      <span class="tag">Requirements Analysis</span>
-    </div>
-
-  </div>
-
-  <!-- UNSCHOOL -->
-
-  <div class="exp-card fade-in">
-
-    <div class="exp-header">
-
+    <div class="role reveal">
+      <div class="role-meta">
+        <p class="dates">Sep 2021 &ndash; Oct 2023</p>
+        <p class="place">Gujarat, India</p>
+      </div>
       <div>
-        <p class="exp-company">
-          Unschool · E-Learning Platform
-        </p>
-
-        <h3 class="exp-title">
-          Product Marketing Intern
-        </h3>
+        <h3>Business Analyst</h3>
+        <p class="org">ARS Industries &middot; ISO 9001 Manufacturing</p>
+        <ul>
+          <li><b>Financial planning and reporting:</b> prepared monthly financial reports, commentary, and leadership decks from P&amp;L and balance sheet data for the founder and managing partner.</li>
+          <li><b>Variance analysis and forecasting:</b> broke budget-vs-actual and forecast-vs-actual gaps into cost and performance drivers, and built driver-based forecasts with scenarios.</li>
+          <li><b>Annual and long-range planning:</b> built business cases for the annual plan (headcount, cost, capex), planned and analyzed G&amp;A overhead, and developed a 2-year cost and capex plan for a new warehouse and machinery, tracking capex against plan.</li>
+          <li><b>Pricing and commercial support:</b> built pricing, margin, and deal calculators with sales, production, and finance, and benchmarked competitor pricing and market share.</li>
+          <li><b>Requirements and systems:</b> gathered and documented business requirements, tracked them in Jira, executed UAT test cases, logged defects in Azure DevOps, and supported change requests during go-lives, including early work on the move from TallyPrime to SAP.</li>
+          <li><b>Reporting and data quality:</b> built 15 dashboards in Power BI and Tableau using SQL, and reconciled reports back to source systems during month-end and quarter-end close.</li>
+          <li><b>Handover:</b> documented processes in SOPs and knowledge articles and trained two successors over two months.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">FP&amp;A</span><span class="tag">Variance Analysis</span><span class="tag">Forecasting</span><span class="tag">Capex Planning</span><span class="tag">Requirements</span><span class="tag">UAT</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">ISO 9001</span>
+        </div>
       </div>
-
-      <span class="exp-date">
-        May 2021 – Jul 2021
-      </span>
-
     </div>
 
-    <p class="exp-desc">
-      Analyzed multi-channel digital marketing performance across advertising,
-      email, and other digital channels. Conducted A/B testing, evaluated user
-      engagement and campaign metrics, and translated findings into optimization
-      recommendations that improved audience engagement by 40%.
-    </p>
-
-    <div class="tag-row">
-      <span class="tag">Digital Marketing</span>
-      <span class="tag">A/B Testing</span>
-      <span class="tag">Campaign Analytics</span>
-      <span class="tag">Audience Engagement</span>
-      <span class="tag">Performance Analysis</span>
+    <div class="role reveal">
+      <div class="role-meta">
+        <p class="dates">Aug 2026 &ndash; Present</p>
+        <p class="place">San Diego, California</p>
+      </div>
+      <div>
+        <h3>Desk Assistant</h3>
+        <p class="org">San Diego State University &middot; Residential Education</p>
+        <ul>
+          <li><b>Primary point of contact</b> in a 24/7 operation, keeping resident records accurate and confidential in StarRez and PeopleSoft and escalating issues promptly.</li>
+        </ul>
+      </div>
     </div>
 
+    <div class="role reveal">
+      <div class="role-meta">
+        <p class="dates">May 2021 &ndash; Jul 2021</p>
+        <p class="place">Gujarat, India</p>
+      </div>
+      <div>
+        <h3>Product &amp; Growth Marketing Intern</h3>
+        <p class="org">Unschool &middot; EdTech Startup</p>
+        <ul>
+          <li><b>Measured growth</b> across email, social, and paid channels, and ran A/B tests that lifted engagement 40%.</li>
+          <li><b>Tracked sign-ups, active users, and retention</b> weekly and explained what drove the changes.</li>
+        </ul>
+      </div>
+    </div>
   </div>
-
 </section>
 
-<!-- EDUCATION -->
-
-<section id="education" class="education-section">
-
-  <p class="section-label">Education</p>
-
-  <h2 class="section-title">
-    Business thinking. Technical depth.
-  </h2>
-
-  <div class="education-grid">
-
-    <!-- SDSU -->
-
-    <div class="education-card fade-in">
-
-      <p class="education-status">
-        Graduate · In Progress
-      </p>
-
-      <h3 class="education-degree">
-        Master of Business Administration<br>
-        Information Systems
-      </h3>
-
-      <p class="education-school">
-        Fowler College of Business<br>
-        San Diego State University
-      </p>
-
-      <div class="education-meta">
-        San Diego, California<br>
-        Aug 2024 – Dec 2026
-      </div>
-
-      <p class="education-courses">
-        <strong>Relevant Coursework:</strong><br>
-        Business Analytics · Enterprise Database Management ·
-        Programming Data-Driven Applications · Financial Reporting & Analysis ·
-        Financial Management · Managerial Accounting · Strategic Thinking ·
-        Operations & Supply Chain Management
-      </p>
-
+<!-- LEADERSHIP & BEYOND -->
+<section id="leadership" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Leadership &amp; Beyond</p>
+      <h2>How I work outside the job description.</h2>
     </div>
-
-    <!-- NUV -->
-
-    <div class="education-card fade-in">
-
-      <p class="education-status">
-        Undergraduate · Completed
-      </p>
-
-      <h3 class="education-degree">
-        Bachelor of Business Administration<br>
-        Finance, Management & Operations
-      </h3>
-
-      <p class="education-school">
-        School of Business and Law<br>
-        Navrachana University
-      </p>
-
-      <div class="education-meta">
-        Gujarat, India<br>
-        May 2019 – Dec 2022
+    <div class="grid-3">
+      <div class="card reveal">
+        <p class="meta">Navrachana University &middot; 2021&ndash;2022</p>
+        <p class="big">500+ tickets</p>
+        <h3>Event Host &amp; Lead Organizer</h3>
+        <p>Led a 4-student team running university events end to end, including a sold-out concert with INR 50K+ profit. Coordinated sponsors, 20+ vendor stalls, artists, and university stakeholders.</p>
       </div>
-
-      <p class="education-courses">
-        <strong>Relevant Coursework:</strong><br>
-        Operations Management · Supply Chain Management · Financial Management ·
-        Quantitative Methods · Business Research · Customer Relationship Management ·
-        Brand Management · Consumer Behavior · Business Strategy
-      </p>
-      
+      <div class="card reveal">
+        <p class="meta">HP Consulting Team &middot; 2026</p>
+        <p class="big">AI, hands-on</p>
+        <h3>AI Knowledge-Sharing Lead</h3>
+        <p>Run live demos and walkthroughs that help teammates use AI tools well: writing clear prompts, building simple agents, and checking every output before it reaches a client.</p>
+      </div>
+      <div class="card reveal">
+        <p class="meta">Instagram &amp; TikTok &middot; @riyaguptx</p>
+        <p class="big">1.2M views</p>
+        <h3>Independent Content Creator</h3>
+        <p>I treat my own account as a data set: 200K+ views and 32K+ accounts reached in 30 days, with 70% of views from non-followers, and individual reels reaching 1.2M and 370K views.</p>
+      </div>
     </div>
-
   </div>
-
 </section>
 
 <!-- PROJECTS -->
-
-<section id="projects" class="projects-section">
-
-  <p class="section-label">Featured Projects</p>
-
-  <h2 class="section-title">
-    Built. Analyzed. Proven.
-  </h2>
-
-  <p class="section-intro">
-    Selected analytical, technical, financial, and product strategy work.
-    Each project below links to supporting work, presentations, models, or code.
-  </p>
-
-  <div class="projects-grid">
-
-    <!-- 01 MIS 686 -->
-
-    <div class="project-card fade-in">
-
-      <p class="project-index">
-        01 · SDSU MIS 686 · Fall 2025
-      </p>
-
-      <h3 class="project-title">
-        Enterprise Cybersecurity Analytics — SOC Database System
-      </h3>
-
-      <p class="project-desc">
-        Designed and built a normalized 12-table relational database representing
-        a Security Operations Center. Deployed the database on AWS RDS and used
-        advanced SQL, Python, and visualization tools to analyze incident performance,
-        including detection and resolution metrics.
-      </p>
-
-      <div class="project-tools">
-        <span class="tool-tag">SQL</span>
-        <span class="tool-tag">MySQL</span>
-        <span class="tool-tag">AWS RDS</span>
-        <span class="tool-tag">Python</span>
-        <span class="tool-tag">Pandas</span>
-        <span class="tool-tag">Tableau</span>
-        <span class="tool-tag">Data Modeling</span>
-      </div>
-
-      <div class="project-links">
-        <a
-          href="https://drive.google.com/drive/folders/1hNmgbBli7hc7aWOBmh5PFGqC8pajr5nM?usp=drive_link"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-link">
-          View Technical Project
-        </a>
-      </div>
-
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Selected Projects</p>
+      <h2>Analysis you can open and check.</h2>
+      <p class="sec-intro">MBA work across finance, analytics, systems, and strategy. Each project links to the model, deck, or code.</p>
     </div>
 
-    <!-- 02 REFLEKT -->
-
-    <div class="project-card fade-in">
-
-      <p class="project-index">
-        02 · SDSU BA 672 · Fall 2025
-      </p>
-
-      <h3 class="project-title">
-        Product Strategy & Go-to-Market Development — Reflekt
-      </h3>
-
-      <p class="project-desc">
-        Co-developed Reflekt, a sustainable blue-light eyewear product concept,
-        and built its go-to-market strategy for the California market. Conducted
-        PESTEL, SWOT, competitive and customer analyses; defined target segments,
-        positioning, pricing, distribution, and promotional strategy; and developed
-        measurable growth objectives.
-      </p>
-
-      <div class="project-tools">
-        <span class="tool-tag">Product Strategy</span>
-        <span class="tool-tag">GTM Strategy</span>
-        <span class="tool-tag">Market Research</span>
-        <span class="tool-tag">PESTEL</span>
-        <span class="tool-tag">SWOT</span>
-        <span class="tool-tag">Segmentation</span>
-        <span class="tool-tag">Positioning</span>
+    <div class="grid-2">
+      <div class="card reveal">
+        <p class="meta">SDSU BA 674 &middot; Spring 2026</p>
+        <h3>Cost of Capital &amp; Investment Analysis: Boeing 7E7</h3>
+        <p>Applied WACC and CAPM to evaluate the 7E7 investment, unlevering and relevering segment betas to isolate risk. Built a risk-adjusted hurdle rate, tested IRR sensitivity across scenarios, and made an investment recommendation.</p>
+        <a class="link" href="https://drive.google.com/file/d/1ws26M9w5TBQuvjVfn74YJi9Yp5Z6t6Ee/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View financial analysis &rarr;</a>
       </div>
-
-      <div class="project-links">
-        <a
-          href="https://drive.google.com/file/d/1Xp9XoGCIaQIjp0Q7kwjObIEhO7DH0AC8/view?usp=drive_link"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-link">
-          View Product Strategy
-        </a>
+      <div class="card reveal">
+        <p class="meta">SDSU BA 640 &middot; Spring 2025</p>
+        <h3>10-K Ratio &amp; Investment Analysis: YETI Holdings</h3>
+        <p>Analyzed YETI's 10-K with ROA, ROE, and DuPont decomposition, ran vertical and horizontal analysis of the balance sheet and income statement, and reviewed the audit opinion to support a lending and investment recommendation.</p>
+        <a class="link" href="https://drive.google.com/drive/folders/1RBre2L-RoLQE-L6bP4QCWzFd--v_MEcL?usp=drive_link" target="_blank" rel="noopener noreferrer">View investment analysis &rarr;</a>
       </div>
-
+      <div class="card reveal">
+        <p class="meta">SDSU MIS 686 &middot; Fall 2025</p>
+        <h3>Enterprise Analytics: SOC Database System</h3>
+        <p>Designed a normalized 12-table relational database for a Security Operations Center, deployed it on AWS RDS, and used SQL, Python, and Tableau to analyze incident detection and resolution metrics.</p>
+        <a class="link" href="https://drive.google.com/drive/folders/1hNmgbBli7hc7aWOBmh5PFGqC8pajr5nM?usp=drive_link" target="_blank" rel="noopener noreferrer">View technical project &rarr;</a>
+      </div>
+      <div class="card reveal">
+        <p class="meta">SDSU MIS 515 &middot; Spring 2026</p>
+        <h3>Demographic Analytics Application: Mental Health &amp; Well-Being</h3>
+        <p>Co-developed a Python application that collects demographics and questionnaire responses, validates and transforms inputs, processes public data sets with Pandas, and compares each user against demographic peer groups.</p>
+        <a class="link" href="https://drive.google.com/file/d/1XKsvQdAKZDyMsd-Izk_miUNHULhnD9I-/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View Python project &rarr;</a>
+      </div>
+      <div class="card reveal">
+        <p class="meta">SDSU BA 649 &middot; Spring 2025</p>
+        <h3>Predictive Analytics &amp; Recommendation Models</h3>
+        <p>Explored a 1,000+ observation data set and built and compared Best Subset, Ridge, Lasso, KNN, and LDA models in R, reaching 88%+ predictive accuracy in the classification workflow.</p>
+        <a class="link" href="https://drive.google.com/drive/folders/1eJenhv_uZTRE6w0G5ofGMkqTN0F2IJ__?usp=drive_link" target="_blank" rel="noopener noreferrer">View analytics project &rarr;</a>
+      </div>
+      <div class="card reveal">
+        <p class="meta">SDSU BA 672 &middot; Fall 2025</p>
+        <h3>Product Strategy &amp; Go-to-Market: Reflekt</h3>
+        <p>Co-developed a sustainable blue-light eyewear concept and its California go-to-market plan: PESTEL, SWOT, competitive and customer analysis, segmentation, positioning, pricing, distribution, and growth goals.</p>
+        <a class="link" href="https://drive.google.com/file/d/1Xp9XoGCIaQIjp0Q7kwjObIEhO7DH0AC8/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View product strategy &rarr;</a>
+      </div>
     </div>
 
-    <!-- 03 MIS 515 -->
-
-    <div class="project-card fade-in">
-
-      <p class="project-index">
-        03 · SDSU MIS 515 · Spring 2026
-      </p>
-
-      <h3 class="project-title">
-        Demographic Analytics Application — Mental Health & Well-Being
-      </h3>
-
-      <p class="project-desc">
-        Co-developed a Python analytics application that collects user demographics
-        and questionnaire responses, validates and transforms inputs, processes
-        public datasets with Pandas, and generates personalized comparisons against
-        demographic peer groups.
-      </p>
-
-      <div class="project-tools">
-        <span class="tool-tag">Python</span>
-        <span class="tool-tag">Pandas</span>
-        <span class="tool-tag">CSV Processing</span>
-        <span class="tool-tag">Input Validation</span>
-        <span class="tool-tag">Data Transformation</span>
-        <span class="tool-tag">Application Logic</span>
+    <h3 class="sub-head reveal">Additional analyses</h3>
+    <div class="grid-2">
+      <div class="card reveal">
+        <p class="meta">SDSU BA 674 &middot; Spring 2026</p>
+        <h3>Capital Budgeting &amp; DCF: Diamond Chemicals</h3>
+        <p>Evaluated a plant modernization investment through NPV, IRR, payback period, opportunity cost, cannibalization, inflation, and capital allocation.</p>
+        <a class="link" href="https://drive.google.com/file/d/12DvVu-OxgVz2OIuGg4zIw9HHzTJLwnF3/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View DCF analysis &rarr;</a>
       </div>
-
-      <div class="project-links">
-        <a
-          href="https://drive.google.com/file/d/1XKsvQdAKZDyMsd-Izk_miUNHULhnD9I-/view?usp=drive_link"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-link">
-          View Python Project
-        </a>
+      <div class="card reveal">
+        <p class="meta">SDSU BA 670 &middot; Spring 2026</p>
+        <h3>Accounting, Cost Analysis &amp; Financial Modeling</h3>
+        <p>Budgeting, cost allocation, profitability, and financial statement analyses, with Excel-based managerial decision models.</p>
+        <a class="link" href="https://drive.google.com/drive/folders/1aBIfTTABnx7Ni0NuT9Z2-sQaL-B-NVIj?usp=drive_link" target="_blank" rel="noopener noreferrer">View financial models &rarr;</a>
       </div>
-
+      <div class="card reveal">
+        <p class="meta">SDSU BA 644 &middot; Fall 2024</p>
+        <h3>Operations Strategy &amp; Global Supply Chain</h3>
+        <p>Compared operating and supply chain strategies across major global companies using competitive, operational, and strategic frameworks.</p>
+        <a class="link" href="https://drive.google.com/file/d/1qPkgQfQVFVMTv4UHn8WhdNz37_N5PrEK/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View strategy analysis &rarr;</a>
+      </div>
+      <div class="card reveal">
+        <p class="meta">Navrachana University &middot; BBA Thesis</p>
+        <h3>Brand Loyalty Research: Nike, Adidas &amp; New Balance</h3>
+        <p>Used surveys, social listening, and text analysis to study how personalized Instagram content relates to engagement, purchase intent, and brand loyalty.</p>
+        <a class="link" href="https://drive.google.com/file/d/1Zp2b7H50X3E8n6co8W5Ka1eK3Q0d9nn1/view?usp=drive_link" target="_blank" rel="noopener noreferrer">View research &rarr;</a>
+      </div>
     </div>
-
-    <!-- 04 BOEING -->
-
-    <div class="project-card fade-in">
-
-      <p class="project-index">
-        04 · SDSU BA 674 · Spring 2026
-      </p>
-
-      <h3 class="project-title">
-        Cost of Capital & Investment Analysis — Boeing 7E7
-      </h3>
-
-      <p class="project-desc">
-        Applied WACC and CAPM to evaluate Boeing's 7E7 investment decision,
-        unlevering and relevering segment betas to isolate risk. Developed a
-        risk-adjusted hurdle rate, tested IRR sensitivity under multiple scenarios,
-        and delivered an investment recommendation.
-      </p>
-
-      <div class="project-tools">
-        <span class="tool-tag">WACC</span>
-        <span class="tool-tag">CAPM</span>
-        <span class="tool-tag">Asset Beta</span>
-        <span class="tool-tag">IRR</span>
-        <span class="tool-tag">Sensitivity Analysis</span>
-        <span class="tool-tag">Excel</span>
-      </div>
-
-      <div class="project-links">
-        <a
-          href="https://drive.google.com/file/d/1ws26M9w5TBQuvjVfn74YJi9Yp5Z6t6Ee/view?usp=drive_link"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-link">
-          View Financial Analysis
-        </a>
-      </div>
-
-    </div>
-
-    <!-- 05 BA 649 -->
-
-    <div class="project-card fade-in">
-
-      <p class="project-index">
-        05 · SDSU BA 649 · Spring 2025
-      </p>
-
-      <h3 class="project-title">
-        Predictive Analytics & Personalized Recommendation Models
-      </h3>
-
-      <p class="project-desc">
-        Analyzed a 1,000+ observation dataset using exploratory analysis,
-        regression and statistical classification. Built and compared Best Subset,
-        Ridge, Lasso, KNN, and LDA models, achieving 88%+ predictive accuracy
-        in the classification workflow.
-      </p>
-
-      <div class="project-tools">
-        <span class="tool-tag">R</span>
-        <span class="tool-tag">Regression</span>
-        <span class="tool-tag">Ridge</span>
-        <span class="tool-tag">Lasso</span>
-        <span class="tool-tag">KNN</span>
-        <span class="tool-tag">LDA</span>
-        <span class="tool-tag">EDA</span>
-      </div>
-
-      <div class="project-links">
-        <a
-          href="https://drive.google.com/drive/folders/1eJenhv_uZTRE6w0G5ofGMkqTN0F2IJ__?usp=drive_link"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-link">
-          View Analytics Project
-        </a>
-      </div>
-
-    </div>
-
-    <!-- 06 BA 640 -->
-
-    <div class="project-card fade-in">
-
-      <p class="project-index">
-        06 · SDSU BA 640 · Spring 2025
-      </p>
-
-      <h3 class="project-title">
-        10-K Ratio & Investment Analysis — YETI Holdings
-      </h3>
-
-      <p class="project-desc">
-        Analyzed YETI Holdings’ 10-K filing, calculating ROA, ROE, and DuPont decomposition,
-        performing vertical and horizontal analysis of the balance sheet and income statement,
-        and reviewing the audit opinion to support a lending and investment recommendation.
-      </p>
-
-      <div class="project-tools">
-        <span class="tool-tag">Financial Statement Analysis</span>
-        <span class="tool-tag">Ratio Analysis</span>
-        <span class="tool-tag">Horizontal Analysis</span>
-        <span class="tool-tag">Vertical Analysis</span>
-        <span class="tool-tag">Excel</span>
-      </div>
-
-      <div class="project-links">
-        <a
-          href="https://drive.google.com/drive/folders/1RBre2L-RoLQE-L6bP4QCWzFd--v_MEcL?usp=drive_link"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="project-link">
-          View Investment Analysis
-        </a>
-      </div>
-
-    </div>
-
   </div>
-
-  <!-- ADDITIONAL PROJECTS -->
-
-  <p class="additional-heading">
-    Additional Analyses
-  </p>
-
-  <div class="additional-grid">
-
-    <!-- DIAMOND CHEMICALS -->
-
-    <div class="additional-card fade-in">
-
-      <p class="additional-meta">
-        SDSU BA 674 · Spring 2026
-      </p>
-
-      <h3 class="additional-title">
-        Capital Budgeting & DCF Analysis — Diamond Chemicals
-      </h3>
-
-      <p class="additional-desc">
-        Evaluated a plant modernization investment through NPV, IRR,
-        payback-period, opportunity-cost, cannibalization, inflation,
-        and capital-allocation analysis.
-      </p>
-
-      <a
-        href="https://drive.google.com/file/d/12DvVu-OxgVz2OIuGg4zIw9HHzTJLwnF3/view?usp=drive_link"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-link">
-        View DCF Analysis
-      </a>
-
-    </div>
-
-    <!-- BA 670 -->
-
-    <div class="additional-card fade-in">
-
-      <p class="additional-meta">
-        SDSU BA 670 · Spring 2026
-      </p>
-
-      <h3 class="additional-title">
-        Accounting, Cost Analysis & Financial Modeling
-      </h3>
-
-      <p class="additional-desc">
-        Developed accounting and decision-support analyses spanning budgeting,
-        cost allocation, profitability, financial statements, and Excel-based
-        managerial decision models.
-      </p>
-
-      <a
-        href="https://drive.google.com/drive/folders/1aBIfTTABnx7Ni0NuT9Z2-sQaL-B-NVIj?usp=drive_link"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-link">
-        View Financial Models
-      </a>
-
-    </div>
-
-    <!-- BA 644 -->
-
-    <div class="additional-card fade-in">
-
-      <p class="additional-meta">
-        SDSU BA 644 · Fall 2024
-      </p>
-
-      <h3 class="additional-title">
-        Operations Strategy & Global Supply Chain Analysis
-      </h3>
-
-      <p class="additional-desc">
-        Analyzed operating and supply-chain strategies across major global
-        companies using competitive, operational, and strategic frameworks.
-      </p>
-
-      <a
-        href="https://drive.google.com/file/d/1qPkgQfQVFVMTv4UHn8WhdNz37_N5PrEK/view?usp=drive_link"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-link">
-        View Strategy Analysis
-      </a>
-
-    </div>
-
-    <!-- BBA THESIS -->
-
-    <div class="additional-card fade-in">
-
-      <p class="additional-meta">
-        Navrachana University · BBA Thesis · 2021–2022
-      </p>
-
-      <h3 class="additional-title">
-        Brand Loyalty Research — Nike, Adidas & New Balance
-      </h3>
-
-      <p class="additional-desc">
-        Used survey research, social listening, and text analysis to examine
-        consumer engagement, purchase intent, brand perception, and the
-        relationship between personalized content and loyalty.
-      </p>
-
-      <a
-        href="https://drive.google.com/file/d/1Zp2b7H50X3E8n6co8W5Ka1eK3Q0d9nn1/view?usp=drive_link"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="project-link">
-        View Research
-      </a>
-
-    </div>
-
-  </div>
-
 </section>
 
-<!-- CERTIFICATION STRIP -->
+<!-- EDUCATION -->
+<section id="education" class="alt">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Education</p>
+      <h2>Business judgment, technical depth.</h2>
+    </div>
+    <div class="grid-2">
+      <div class="card edu reveal">
+        <p class="meta">Graduate &middot; Completing Dec 2026</p>
+        <h3>Master of Business Administration, specializing in Information Systems (STEM-Designated)</h3>
+        <p class="school">Fowler College of Business, San Diego State University</p>
+        <p class="loc">San Diego, California</p>
+        <p class="courses"><b>Relevant coursework:</b> Financial Management, Financial Reporting &amp; Analysis, Managerial Accounting, Business Analytics, Enterprise Database Management, Programming Data-Driven Applications, Strategic Program Management, Operations &amp; Supply Chain Management</p>
+      </div>
+      <div class="card edu reveal">
+        <p class="meta">Undergraduate</p>
+        <h3>Bachelor of Business Administration</h3>
+        <p class="school">School of Business and Law, Navrachana University</p>
+        <p class="loc">Gujarat, India</p>
+        <p class="courses"><b>Relevant coursework:</b> Financial Management I &amp; II, Business Accounting, Business Taxation, Operations Management, Supply Chain Management, Quantitative Methods, Consumer Behavior, Brand Management</p>
+      </div>
+    </div>
 
-<div class="cert-strip">
-
-  <div class="cert-inner">
-
-    <span class="cert-label">
-      Certified →
-    </span>
-
-    <span class="cert-badge">
-      Product Management & PLG — Pendo
-    </span>
-
-    <span class="cert-badge">
-      Product Experimentation — Product School
-    </span>
-
-    <span class="cert-badge">
-      AI for Product & Leadership — Product School
-    </span>
-
-    <span class="cert-badge">
-      Predictive Project Management — PMI
-    </span>
-
+    <div class="certs reveal">
+      <span class="lbl">Certifications</span>
+      <span class="cert">Predictive Project Management &middot; PMI</span>
+      <span class="cert">Product Management &amp; Product-Led Growth &middot; Pendo</span>
+      <span class="cert">Product Experimentation &middot; Product School</span>
+      <span class="cert">AI for Product &middot; Product School</span>
+    </div>
   </div>
-
-</div>
+</section>
 
 <!-- SKILLS -->
-
 <section id="skills">
-
-  <p class="section-label">
-    Skills
-  </p>
-
-  <h2 class="section-title">
-    What I actually know how to use.
-  </h2>
-
-  <div class="skills-grid">
-
-    <!-- ANALYTICS -->
-
-    <div class="skill-group fade-in">
-
-      <p class="skill-group-title">
-        Analytics & Data Science
-      </p>
-
-      <ul class="skill-list">
-        <li>SQL — joins, subqueries, CTEs</li>
-        <li>Python — Pandas, NumPy, Matplotlib</li>
-        <li>R & RStudio</li>
-        <li>Regression Modeling</li>
-        <li>Statistical Classification</li>
-        <li>EDA & Feature Engineering</li>
-        <li>Trend & Variance Analysis</li>
-      </ul>
-
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <p class="sec-label">Skills</p>
+      <h2>What I use day to day.</h2>
     </div>
-
-    <!-- FINANCE -->
-
-    <div class="skill-group fade-in">
-
-      <p class="skill-group-title">
-        Finance & Decision Analysis
-      </p>
-
-      <ul class="skill-list">
-        <li>WACC & CAPM</li>
-        <li>DCF & NPV Analysis</li>
-        <li>IRR & Sensitivity Analysis</li>
-        <li>Capital Budgeting</li>
-        <li>Cost & Profitability Analysis</li>
-        <li>Financial Statement Analysis</li>
-        <li>Excel Financial Modeling</li>
-      </ul>
-
+    <div class="grid-3">
+      <div class="card skill-group reveal">
+        <h3>Finance &amp; Planning</h3>
+        <ul>
+          <li>FP&amp;A, budgeting &amp; forecasting</li>
+          <li>Variance &amp; driver analysis</li>
+          <li>Capex &amp; long-range planning</li>
+          <li>DCF, NPV, IRR, WACC</li>
+          <li>Financial statement analysis</li>
+          <li>Pricing &amp; margin analysis</li>
+        </ul>
+      </div>
+      <div class="card skill-group reveal">
+        <h3>Business Analysis</h3>
+        <ul>
+          <li>Requirements gathering &amp; documentation</li>
+          <li>Process mapping (current and future state)</li>
+          <li>Root cause analysis</li>
+          <li>UAT &amp; defect tracking</li>
+          <li>Change management &amp; SOPs</li>
+          <li>Jira, Azure DevOps, ServiceNow, Lucidchart</li>
+        </ul>
+      </div>
+      <div class="card skill-group reveal">
+        <h3>Data &amp; AI</h3>
+        <ul>
+          <li>SQL, Python (Pandas), R</li>
+          <li>Power BI, Tableau, Power Query</li>
+          <li>Advanced Excel (modeling, macros, pivots)</li>
+          <li>AWS RDS, relational data modeling</li>
+          <li>Claude agents, prompt libraries, Copilot</li>
+          <li>ERP exposure: TallyPrime, SAP</li>
+        </ul>
+      </div>
     </div>
-
-    <!-- BI -->
-
-    <div class="skill-group fade-in">
-
-      <p class="skill-group-title">
-        BI & Data Platforms
-      </p>
-
-      <ul class="skill-list">
-        <li>Power BI</li>
-        <li>Tableau</li>
-        <li>Advanced Excel</li>
-        <li>AWS RDS</li>
-        <li>MySQL</li>
-        <li>KPI Dashboards</li>
-        <li>Executive Reporting</li>
-      </ul>
-
-    </div>
-
-    <!-- OPERATIONS -->
-
-    <div class="skill-group fade-in">
-
-      <p class="skill-group-title">
-        Business Analysis & Operations
-      </p>
-
-      <ul class="skill-list">
-        <li>Requirements Analysis</li>
-        <li>Process Mapping — As-Is / To-Be</li>
-        <li>Root Cause Analysis</li>
-        <li>UAT & Validation</li>
-        <li>ERP · MRP · MES</li>
-        <li>SOP Development</li>
-        <li>Continuous Improvement</li>
-      </ul>
-
-    </div>
-
-    <!-- PRODUCT -->
-
-    <div class="skill-group fade-in">
-
-      <p class="skill-group-title">
-        Product & Market Strategy
-      </p>
-
-      <ul class="skill-list">
-        <li>Market Research</li>
-        <li>Competitive Analysis</li>
-        <li>Segmentation & Positioning</li>
-        <li>Product Strategy</li>
-        <li>Go-to-Market Strategy</li>
-        <li>A/B Testing</li>
-        <li>Campaign Performance Analytics</li>
-      </ul>
-
-    </div>
-
-    <!-- TOOLS -->
-
-    <div class="skill-group fade-in">
-
-      <p class="skill-group-title">
-        Tools & Collaboration
-      </p>
-
-      <ul class="skill-list">
-        <li>Jira & Agile/Scrum</li>
-        <li>SharePoint</li>
-        <li>Microsoft 365</li>
-        <li>Google Workspace</li>
-        <li>Claude & ChatGPT</li>
-        <li>AI-Assisted Analytical Workflows</li>
-        <li>Cross-Functional Collaboration</li>
-      </ul>
-
-    </div>
-
   </div>
-
 </section>
 
 <!-- CONTACT -->
-
-<section class="contact-section" id="contact">
-
-  <p
-    class="section-label"
-    style="justify-content: center;">
-    Contact
-  </p>
-
-  <h2 class="contact-title">
-    Open to the<br>
-    <span>right opportunity.</span>
-  </h2>
-
-  <p class="contact-sub">
-
-    MBA Candidate in Information Systems · Graduating December 2026
-
-    <br>
-
-    Seeking full-time opportunities beginning after graduation
-
-    <br>
-
-    <span class="contact-sub-secondary">
-      San Diego, CA · Open to California & Remote
-    </span>
-
-    <br>
-
-    <span class="contact-sub-tertiary">
-      Eligible for up to 36 months of OPT/STEM OPT work authorization
-    </span>
-
-  </p>
-
-  <div class="contact-links">
-
-    <a
-      href="mailto:guptariya471@gmail.com"
-      class="contact-link">
-      guptariya471@gmail.com
-    </a>
-
-    <a
-      href="https://linkedin.com/in/riyaguptx"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="contact-link">
-      linkedin.com/in/riyaguptx
-    </a>
-
-    <a
-      href="tel:6196758598"
-      class="contact-link">
-      (619) 675-8598
-    </a>
-
+<section id="contact" class="contact">
+  <div class="wrap">
+    <p class="sec-label">Contact</p>
+    <h2>Open to the right opportunity.</h2>
+    <p>Seeking full-time roles in business analysis, FP&amp;A, BI and analytics, and strategy and operations, starting in early 2027.</p>
+    <p class="small">Based in San Diego &middot; Open to relocation and remote roles &middot; Eligible for up to 36 months of OPT/STEM OPT work authorization</p>
+    <div class="contact-links">
+      <a href="mailto:guptariya471@gmail.com">guptariya471@gmail.com</a>
+      <a href="https://linkedin.com/in/riyaguptx" target="_blank" rel="noopener noreferrer">linkedin.com/in/riyaguptx</a>
+      <a href="tel:6196758598">(619) 675-8598</a>
+    </div>
   </div>
-
 </section>
 
-<!-- FOOTER -->
-
 <footer>
-
-  <p>
-    © 2026 Riya Gupta — San Diego, CA
-  </p>
-
-  <p class="status">
-    available for opportunities
-  </p>
-
+  <div class="wrap">
+    <p>&copy; 2026 Riya Gupta</p>
+    <p>San Diego, California</p>
+  </div>
 </footer>
 
 <script>
-
-const observer = new IntersectionObserver(
-  (entries) => {
-
-    entries.forEach((entry) => {
-
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-      }
-
-    });
-
-  },
-  {
-    threshold: 0.08
-  }
-);
-
-document
-  .querySelectorAll('.fade-in')
-  .forEach((el) => observer.observe(el));
-
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visible')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}});
+  },{threshold:0.08});
+  els.forEach(function(e){io.observe(e)});
+})();
 </script>
-
 </body>
 </html>
