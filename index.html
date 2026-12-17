@@ -119,6 +119,8 @@ h2{font-family:var(--serif);font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:700
 .certs{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2.5rem;align-items:center}
 .certs .lbl{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-right:.5rem}
 .cert{font-size:.82rem;padding:.45rem .9rem;border:1px solid var(--line);background:var(--card);border-radius:2px}
+a.cert{text-decoration:none;color:var(--ink);border-color:var(--accent);transition:all .2s}
+a.cert:hover{background:var(--accent-soft)}
 
 /* SKILLS */
 .skill-group h3{font-family:var(--serif);font-size:1.1rem;margin-bottom:.9rem;padding-bottom:.7rem;border-bottom:1px solid var(--line)}
@@ -281,14 +283,14 @@ footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;fle
         <p class="org">HP Inc. &middot; SDSU MBA Consulting Program</p>
         <ul>
           <li><b>Lead the business model and strategy workstream</b> on a five-person team evaluating HP's new take-back program for used printing consumables, meeting HP's Barcelona team weekly across time zones (details under NDA).</li>
-          <li><b>Sized the market and built the competitor benchmark:</b> about 110,000 U.S. printing businesses and 585 manufacturers from U.S. Census NAICS data and printing association reports, plus a benchmark of competitor take-back programs that HP will use for its funding case.</li>
-          <li><b>Designed and ran the research:</b> wrote interview guides and survey questions, analyzed our 41 survey and interview responses, and joined 20 of the 30 interviews, including 11 site visits.</li>
-          <li><b>Turned findings into a recommendation HP is taking forward:</b> production staff were the main point of contact 78% of the time, so I proposed dual incentives for print service providers and their production staff.</li>
+          <li><b>Led the competitive analysis and sized the market:</b> about 110,000 U.S. printing businesses and 585 manufacturers from U.S. Census NAICS data and printing association reports, plus a benchmark of competitor take-back programs that HP will use to make the case for funding.</li>
+          <li><b>Designed and ran the research:</b> wrote interview guides and survey questions, analyzed our 41 survey and interview responses, coded interview notes into themes, and joined 20 of the 30 interviews, including 11 site visits.</li>
+          <li><b>Ran the project cadence:</b> led weekly client calls (agendas, follow-ups, action items), sent status updates to HP and our program lead, built our Gantt chart, and tracked the plan, risks, and dependencies in Smartsheet.</li>
+          <li><b>Delivered recommendations HP is taking forward:</b> co-wrote the client proposal, built the decks for HP management, and presented in our final presentation to HP, which will use our recommendations to seek funding.</li>
           <li><b>Built Claude Projects</b> on our code-named primary research so the team could query survey and interview data directly, and maintain a reusable prompt library, checking every output for accuracy.</li>
-          <li><b>Lead AI knowledge-sharing sessions</b> for the team, with live demos and slides on building AI tools into daily work.</li>
         </ul>
         <div class="tags">
-          <span class="tag">Program Evaluation</span><span class="tag">Business Model Strategy</span><span class="tag">Competitive Analysis</span><span class="tag">Customer Research</span><span class="tag">Market Sizing</span><span class="tag">Stakeholder Management</span><span class="tag">Claude Projects</span>
+          <span class="tag">Program Evaluation</span><span class="tag">Business Model Strategy</span><span class="tag">Competitive Analysis</span><span class="tag">Customer Research</span><span class="tag">Market Sizing</span><span class="tag">Project Management</span><span class="tag">Stakeholder Management</span><span class="tag">Claude Projects</span>
         </div>
       </div>
     </div>
@@ -303,20 +305,21 @@ footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;fle
         <p class="org">ARS Industries &middot; ISO 9001 Manufacturing</p>
         <ul>
           <li><b>Process improvement:</b> traced a $30,000 annual scrap and rework loss to hand-typed CAD dimensions, built an Excel macro that pulls them straight from CAD exports, and trained supervisors to use it, cutting entry errors from 12% to under 4% and saving $24,000 a year.</li>
-          <li><b>SAP Business One rollout:</b> led a 3&ndash;4 month rollout across Finance, Sales, Purchasing, Inventory, and Production with an outside implementation partner, owning data cleanup, item master and BOM standardization, UAT, and training for our ~10-person team.</li>
+          <li><b>SAP Business One rollout:</b> led a 3&ndash;4 month rollout across Finance, Sales, Purchasing, Inventory, and Production with an outside implementation partner, helping compare vendors and select the partner, and owning data cleanup, item master and BOM standardization, data migration from TallyPrime, UAT, training for our ~10-person team, and post-go-live support logged in Jira.</li>
           <li><b>Financial planning and reporting:</b> prepared monthly financial reports, commentary, and leadership decks from P&amp;L and balance sheet data for the founder and managing partner.</li>
-          <li><b>Variance analysis and forecasting:</b> broke budget-vs-actual and forecast-vs-actual gaps into cost and performance drivers, and built driver-based forecasts with scenarios.</li>
-          <li><b>Annual and long-range planning:</b> built business cases for the annual plan (headcount, cost, capex), planned and analyzed G&amp;A overhead, and developed a 2-year cost and capex plan for new machinery, analyzing machine utilization, cycle times, and outsourcing costs, and tracked capex against plan.</li>
-          <li><b>Cash, AR, and AP:</b> forecasted cash flow, tracked working capital, ran customer credit checks, managed payment terms and collections, reconciled sub-ledgers to the general ledger, and helped resolve invoice and payment disputes.</li>
-          <li><b>Procurement and supply chain:</b> created and tracked purchase orders, returns, and change orders in SAP and TallyPrime, consolidated PO and BOM data to find recurring raw-material demand for vendor negotiations, built rolling material consumption forecasts, and re-planned production when materials ran late.</li>
-          <li><b>Pricing and commercial support:</b> built pricing, margin, and deal calculators with sales, production, and finance, and benchmarked competitor pricing and market share.</li>
-          <li><b>Requirements and systems:</b> led requirements sessions, wrote functional specs, tracked work in Jira, executed UAT test cases, logged defects with IT and retested fixes, and supported change requests during go-lives.</li>
-          <li><b>Reporting and data quality:</b> built 15 dashboards in Power BI and Tableau on SQL for 10 users, including a raw-material and vendor tracker (days on hand, open PO aging, vendor on-time delivery) that led the managing partner to move to blanket purchase agreements; reconciled reports to source systems during close and cleaned up customer master data.</li>
-          <li><b>Data and automation:</b> automated PO and inventory reporting with SQL, Python, and Power Automate, cutting about 2 hours a day of manual exports and Excel cleanup to minutes, and segmented customers on purchase data to track repeat-customer trends.</li>
+          <li><b>Revenue, variance analysis, and forecasting:</b> explained why revenue moved by breaking changes into price, volume, and mix and tracking average selling price by customer, product, and region; broke budget-vs-actual and forecast-vs-actual gaps into cost and performance drivers; and built driver-based forecasts with scenarios.</li>
+          <li><b>Annual and long-range planning:</b> built business cases for the annual plan (headcount, cost, capex), planned and analyzed G&amp;A overhead, and developed a 2-year cost and capex plan for new machinery, analyzing machine utilization, cycle times, and outsourcing costs, which led leadership to buy the machinery; tracked capex against plan.</li>
+          <li><b>Cash, AR, and AP:</b> forecasted cash flow, tracked working capital, ran customer credit checks, managed payment terms and collections, reconciled sub-ledgers to the general ledger, and helped resolve invoice, payment, and credit note disputes.</li>
+          <li><b>Procurement and supply chain:</b> created and tracked purchase orders, returns, and change orders in SAP and TallyPrime; joined sales-and-production planning to align the sales forecast with capacity and materials; set reorder points and safety stock; tracked vendor delivery times and supplier rejects; and re-planned production when materials ran late.</li>
+          <li><b>Indirect procurement and asset upkeep:</b> handled quotes, POs, and renewals for software licenses, IT services, machine maintenance contracts, instrument calibration, and repairs, tracked maintenance schedules and calibration due dates, and processed POs and renewals for ISO 9001 audits and accounting services.</li>
+          <li><b>Pricing and commercial support:</b> built pricing, margin, and deal calculators with sales, production, and finance, benchmarked competitor pricing and market share, and rolled out pricing updates across nearly all customers.</li>
+          <li><b>Requirements and systems:</b> took report and system-change requests from every team through intake, prioritized them, and ran approvals; led requirements sessions, wrote functional specs, tracked work in Jira, executed UAT test cases, and logged defects with IT and retested fixes.</li>
+          <li><b>Reporting and data quality:</b> built 15 dashboards in Power BI and Tableau on SQL for 10 users, covering sales, inventory, returns, and credit notes, including a raw-material and vendor tracker (days on hand, open PO aging, vendor on-time delivery) that led the managing partner to move to blanket purchase agreements; monitored refreshes, documented metric definitions and data dictionaries, reconciled reports to source systems during close, and cleaned up customer master data.</li>
+          <li><b>Data, models, and automation:</b> built Python (pandas) models for production cost estimation (material, labor, overhead scenarios for pricing) and data validation (flagging duplicates, missing values, and incorrect calculations); automated PO and inventory reporting with SQL, Python, and Power Automate, cutting about 2 hours a day of manual work to minutes; and segmented customers on purchase data to track repeat-customer trends.</li>
           <li><b>Handover:</b> documented processes in SOPs and knowledge articles and trained two successors over two months.</li>
         </ul>
         <div class="tags">
-          <span class="tag">FP&amp;A</span><span class="tag">Variance Analysis</span><span class="tag">Forecasting</span><span class="tag">Capex Planning</span><span class="tag">Cash Flow</span><span class="tag">Procurement</span><span class="tag">SAP Business One</span><span class="tag">Requirements</span><span class="tag">UAT</span><span class="tag">SQL</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">ISO 9001</span>
+          <span class="tag">FP&amp;A</span><span class="tag">Variance Analysis</span><span class="tag">Forecasting</span><span class="tag">Capex Planning</span><span class="tag">Cash Flow</span><span class="tag">Procurement</span><span class="tag">SAP Business One</span><span class="tag">Requirements</span><span class="tag">UAT</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Power BI</span><span class="tag">Tableau</span><span class="tag">ISO 9001</span>
         </div>
       </div>
     </div>
@@ -346,7 +349,8 @@ footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;fle
         <p class="org">Unschool &middot; EdTech Startup</p>
         <ul>
           <li><b>Ran A/B tests</b> across email, landing pages, social posts and ads, and webinars, checking results for statistical significance and lifting engagement 40%.</li>
-          <li><b>Tracked the funnel</b> from visit to sign-up to enrollment, plus active users and retention weekly, and explained what drove the changes.</li>
+          <li><b>Tracked the funnel and forecast growth:</b> followed users from visit to sign-up to enrollment in GA4 (user flows and session data), forecast sign-ups, active users, and retention, and dug into why channel metrics rose or dropped.</li>
+          <li><b>Measured campaign performance:</b> set up GA4 events for campaigns and tracked ad spend against results (ROAS, cost per sign-up) in Meta Ads Manager, with before-and-after reads on campaign lift.</li>
           <li><b>Analyzed sales channels, promotions, and pricing:</b> compared sign-ups across college partnerships, ads, sales calls, and campus workshops, tested course prices against competitors, and tracked discount codes, limited-time offers, and bundles, which tended to outsell single courses.</li>
           <li><b>Updated course landing pages</b> (descriptions, images, pricing) and SEO for launches.</li>
         </ul>
@@ -494,6 +498,13 @@ footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;fle
       <span class="cert">Product Experimentation &middot; Product School</span>
       <span class="cert">AI for Product &middot; Product School</span>
     </div>
+
+    <div class="certs reveal" style="margin-top:1rem">
+      <span class="lbl">Anthropic Academy</span>
+      <a class="cert" href="https://academy.claude.com/verify/8b0db6c0cd8ce9400c5a195cc0925678" target="_blank" rel="noopener noreferrer">AI Fluency: Framework &amp; Foundations &rarr;</a>
+      <a class="cert" href="https://academy.claude.com/verify/5cbf3806a5c4fef869132748b8264b9c" target="_blank" rel="noopener noreferrer">AI Fluency for Builders &rarr;</a>
+      <a class="cert" href="https://academy.claude.com/verify/07262f1a84c745d4dc94b67eb7e4034c" target="_blank" rel="noopener noreferrer">Building Effective Human-Agent Teams &rarr;</a>
+    </div>
   </div>
 </section>
 
@@ -535,7 +546,7 @@ footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;fle
           <li>Power BI, Tableau, Power Query</li>
           <li>Advanced Excel (modeling, macros, pivots)</li>
           <li>AWS RDS, relational data modeling</li>
-          <li>Claude Projects, prompt libraries, Copilot</li>
+          <li>Claude Projects, prompt libraries, Copilot (Anthropic Academy: AI Fluency, Human-Agent Teams)</li>
           <li>ERP: SAP Business One, TallyPrime</li>
           <li>A/B testing, GA4, Looker Studio</li>
         </ul>
@@ -552,7 +563,7 @@ footer .wrap{display:flex;justify-content:space-between;padding:1.25rem 2rem;fle
     <p>Seeking full-time roles in business analysis, FP&amp;A, BI and analytics, and strategy and operations, starting in early 2027.</p>
     <p class="small">Based in San Diego &middot; Open to relocation and remote roles &middot; Eligible for up to 36 months of OPT/STEM OPT work authorization</p>
     <div class="contact-links">
-      <a href="mailto:guptariya471@gmail.com">guptariya471@gmail.com</a>
+      <a href="mailto:riyaguptx@gmail.com">riyaguptx@gmail.com</a>
       <a href="https://linkedin.com/in/riyaguptx" target="_blank" rel="noopener noreferrer">linkedin.com/in/riyaguptx</a>
       <a href="tel:6196758598">(619) 675-8598</a>
     </div>
